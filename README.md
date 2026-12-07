@@ -1,5 +1,7 @@
 # Pollen Radio
 
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
+
 A one-minute radio station for any idea. Pollen Radio is an
 [Agent Skill](https://agentskills.io) that turns a theme into cover art, a host
 script and a spoken segment with [Pollinations](https://pollinations.ai) text,
