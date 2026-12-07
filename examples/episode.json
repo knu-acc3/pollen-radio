@@ -1,0 +1,15 @@
+{
+  "plan": {
+    "title": "Last Wake",
+    "station_id": "Mariner’s Hour, Station 7, midnight airwaves.",
+    "host_script": "It’s 11:40 p.m. on February 14th, on Brier Island, where the tide line draws a thin silver edge across the salt grass. I stand by the slip near the white clapboard boathouse, listening to the piling creak as if it remembers every arrival. The ferry, the Mabel Jean, turns its bow light toward shore at 11:55 and waits for the last pair of steps—boots on the planks, then the soft knock of a lantern against a rail. A woman in a wool cap hands the driver a paper ticket folded twice. The engine settles into a low, steady hum, and the slip darkens behind them. When the rope goes slack, the water looks darker than it did a moment ago.",
+    "cover_prompt": "A lone small ferry at night departing a wooden dock on Brier Island, February midwinter, bow light cutting through mist and salt spray, white clapboard boathouse in background, wet planks with one folded paper ticket on the edge, dark water with faint tide lines, quiet empty shoreline, cinematic low light, realistic.",
+    "transcript": "It’s 11:40 p.m. on February 14th, on Brier Island, where the tide line draws a thin silver edge across the salt grass. I stand by the slip near the white clapboard boathouse, listening to the piling creak as if it remembers every arrival. The ferry, the Mabel Jean, turns its bow light toward shore at 11:55 and waits for the last pair of steps—boots on the planks, then the soft knock of a lantern against a rail. A woman in a wool cap hands the driver a paper ticket folded twice. The engine settles into a low, steady hum, and the slip darkens behind them. When the rope goes slack, the water looks darker than it did a moment ago."
+  },
+  "models": {
+    "text": "openai/gpt-5.4-nano",
+    "image": "tongyi-mai/z-image-turbo",
+    "audio": "openai/tts-1",
+    "voice": "nova"
+  }
+}
